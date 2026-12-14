@@ -28,7 +28,7 @@ Search for "Shopify Integration Settings", and open the store. The buttons at th
 | --- | --- |
 | Enabled | The scheduled sync and the **Sync Orders** button work only when this is ticked. |
 | Shop Name | The first part of the shop address. For `my-shop.myshopify.com`, enter `my-shop`. |
-| API Version | The Shopify Admin API version, for example `2026-07`. |
+| API Version | The Shopify Admin API version, for example `2026-10`. |
 | Access Token | The Admin API access token of the Shopify app. |
 
 ### 4.2 Order Sync Tab

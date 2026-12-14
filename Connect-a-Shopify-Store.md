@@ -37,7 +37,7 @@ Search for "Shopify Setup". The page lists the stores that are connected.
 
 1. Click **Connect a Store**.
 2. Enter the **Shop Name**. For `my-shop.myshopify.com`, enter `my-shop`.
-3. Enter the **API Version**, for example `2026-07`.
+3. Enter the **API Version**, for example `2026-10`.
 4. Enter the **Access Token**.
 5. Click **Test Connection**.
 

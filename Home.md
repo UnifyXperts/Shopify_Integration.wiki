@@ -1,5 +1,7 @@
 This is the user guide of Shopify Integration, a Frappe app that connects a Shopify store to ERPNext.
 
+The app keeps the exact sales tax of each Shopify order. With the TaxJar Integration app, the **TaxJar Tax Handling** of a store tells TaxJar whether to file that tax.
+
 Start with **Connect a Shopify Store**, then read the page of each feature that you use.
 
 - [Connect a Shopify Store](Connect-a-Shopify-Store)

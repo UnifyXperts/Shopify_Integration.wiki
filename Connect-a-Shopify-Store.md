@@ -53,6 +53,7 @@ Turn on only what the store needs. Each feature asks only for its own fields. Yo
 
 | Group | Features |
 | --- | --- |
+| Sales Tax (TaxJar) | TaxJar Tax Handling. The group shows only when the TaxJar Integration app is installed. See **Shopify Integration Settings**. |
 | Payments and Invoices | Make Payment Entries, Invoice Paid Orders, Invoice Delivery Notes |
 | Payouts | Sync Payouts, and the Journal Entry of each payout |
 | Stock Sync | Sync Stock Levels |

@@ -8,3 +8,8 @@
 - [Shopify Stock Sync and Locations](Shopify-Stock-Sync-and-Locations)
 - [Shopify Payouts](Shopify-Payouts)
 - [Shopify Shipment Tracking](Shopify-Shipment-Tracking)
+
+**Legal**
+
+- [Terms of Service](Terms-of-Service)
+- [Privacy Policy](Privacy-Policy)
